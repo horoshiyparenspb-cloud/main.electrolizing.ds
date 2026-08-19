@@ -1,0 +1,14 @@
+# Промежуточные файлы arduino-cli: ~130 МБ на скетч, пересоздаются сборкой
+sketches/*/build/
+*.elf
+*.map
+*.merged.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Временные файлы тестов
+/tmp/
+*.o
+a.out
